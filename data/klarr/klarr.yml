@@ -1,0 +1,11 @@
+name: "Klarr"
+description: "Restaurant platform whose Visibility module tracks whether ChatGPT, Gemini, Claude, Perplexity, Le Chat, DeepSeek and Doubao mention a restaurant when guests ask them where to eat. It shows each assistant's exact answer, the restaurants named instead and the sites the assistants rely on, then turns the gaps into ready-made fixes. Klarr also handles commission-free bookings, the Google listing, reviews and social posts. AI visibility is in the Visibility plan, 37.50 EUR excl. VAT per month with a 14-day free trial."
+source_url: "https://www.klarr.net/en"
+category: "AI Visibility Tracking"
+tags:
+  - "paid"
+  - "ai-powered"
+  - "ai-visibility-tracking"
+icon_url: "https://icons.duckduckgo.com/ip3/klarr.net.ico"
+markdown: "## Overview\n\nKlarr is an AI-driven platform for independent restaurants, published by EDIREF, a company based in Paris. Its AI visibility screen starts from the questions a guest would ask an assistant (discovering, comparing or booking a restaurant), asks them to ChatGPT, Gemini, Claude, Perplexity, Mistral's Le Chat, DeepSeek and Doubao, and keeps each exact answer with its date. It shows a score, the share of voice, the competitors the assistants recommend and the sites they rely on, such as Tripadvisor. Klarr asks again every month and turns the questions where the restaurant is missing into fixes to approve: answers for its listing, details for the sites the assistants read, and articles for its website.\n\nThe same platform handles commission-free bookings, a website with QR menu, table and takeaway ordering, a Wallet loyalty card, a guest CRM and a unified inbox.\n\n## Pricing\n\nPaid. AI visibility is part of the Visibility plan at 37.50 EUR excl. VAT per month, with a 14-day free trial and no card. Visibility and Bookings together cost 59 EUR excl. VAT per month.\n\n## Links\n\n- Website: <https://www.klarr.net/en>\n- AI visibility help: <https://www.klarr.net/aide/en/visibilite-ia>\n"
+updated_at: "2026-12-20 17:20"
