@@ -4,7 +4,7 @@ Seonix asks ChatGPT and Gemini the questions buyers ask and shows how often the 
 
 ## Pricing
 
-Freemium. The free plan includes the site analysis, an SEO audit and one article. Paid plans start at $49 per month (30 articles).
+Freemium. The free plan includes the site analysis, an SEO audit and one article. The paid plan is $49 per month (30 articles) and includes the weekly ChatGPT and Gemini check.
 
 ## Links
 
